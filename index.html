@@ -2,52 +2,64 @@
 <html lang="es">
 <head>
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Página de pruebas con JavaScript</title>
     <script src="pruebaJavaScript.js" defer></script>
     <link rel="stylesheet" href="estilos.css">
 
   </head>
   <body>
-    <div class="form-container">
+    <div class="contenido">
 
-      <h1>Diplomatura Programa Puentes</h1>
-      
-      <form id="logInForm">
-        
-        <div class="campo-form">
-          <label for="inputApellido">Apellido</label>
-          <input type="text" id="inputApellido" required>
+      <div class="form-container">
+
+        <h1>Diplomatura Programa Puentes</h1>
+
+        <form id="logInForm">
+
+          <div class="campo-form">
+            <label for="inputApellido">Apellido</label>
+            <input type="text" id="inputApellido" required>
+          </div>
+
+          <div class="campo-form">
+            <label for="inputNombre">Nombre</label>
+            <input type="text" id="inputNombre" required>
+          </div>
+
+          <div class="campo-form">
+            <label for="inputEmail">Email</label>
+            <input type="email" id="inputEmail" required>
+          </div>
+
+          <div class="campo-form">
+            <label for="inputDni">DNI</label>
+            <input type="number" id="inputDni" required>
+          </div>
+
+          <div class="campo-form">
+            <label for="inputTelefono">Teléfono</label>
+            <input type="number" id="inputTelefono" required>
+          </div>
+
+          <button type="submit">Anotarse a preinscripción</button>
+
+        </form>
+
+      </div>
+
+      <aside class="aviso">
+        <h2>Aviso importante</h2>
+        <p>Por favor, asegúrese de completar todos los campos del formulario con datos correctos y actualizados; de lo contrario, no podremos ponernos en contacto con usted para brindarle la información requerida.</p>
+        <p>Tenga en cuenta que el envío de este formulario constituye únicamente una instancia de preinscripción y no garantiza ni confirma la inscripción definitiva en la propuesta educativa. A la brevedad, será añadido a un grupo de WhatsApp oficial desde el cual recibirá las instrucciones y novedades correspondientes para continuar con el proceso.</p>
+
+        <div class="campo-aviso">
+          <input type="checkbox" id="checkAviso" form="logInForm" required>
+          <label for="checkAviso">Leí y entiendo el aviso.</label>
         </div>
-
-        <div class="campo-form">
-          <label for="inputNombre">Nombre</label>
-          <input type="text" id="inputNombre" required>
-        </div>
-
-        <div class="campo-form">
-          <label for="inputEmail">Email</label>
-          <input type="email" id="inputEmail" required>
-        </div>
-
-        <div class="campo-form">
-          <label for="inputDni">DNI</label>
-          <input type="number" id="inputDni" required>
-        </div>
-
-        <div class="campo-form">
-          <label for="inputTelefono">Teléfono</label>
-          <input type="number" id="inputTelefono" required>
-        </div>
-
-        <button type="submit">Anotarse a preinscripción</button>
-
-
-
-      </form>
+      </aside>
 
     </div>
-
-    
 
     <footer>
 
