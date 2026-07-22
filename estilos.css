@@ -1,0 +1,44 @@
+
+.form-container {
+  display: grid;
+  color: white;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  width: 600px;
+  height: 500px;
+  background-color: #132334;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.campo-form {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.form-container button {
+  margin-top: 10px;
+  align-items: center;
+}
+.form-container h1 {
+  text-align: center;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRthbYydsAN-LttOZqDl1Fygytm5PeWAyKjlaiChNngfG92T7nQIQ1_4Go&s=10");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* opcional: efecto parallax, la imagen no scrollea */
+}
+
+.form-group {
+  display: grid;
+  grid-template-columns: 120px 1fr; /* ancho fijo para labels, resto para el input */
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
